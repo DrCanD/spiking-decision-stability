@@ -1,0 +1,67 @@
+{
+  "seed": 480033,
+  "eligible": 192,
+  "excluded": 64,
+  "targets": 498,
+  "unique_triples": 498,
+  "unique_recordings": 1236,
+  "unique_speakers": 192,
+  "triple_digest": "4e3f9c583b8721e4168520a90b99a9914bdff838ba6110b402e8266e84eaa598",
+  "source_hash": "e1a875d688d8c838952d10f77cc6a4bfba6875adb04eca49232413997ce4d464",
+  "protocol_hash": "3eff407cb1ff25a288990c53f966bf2312adf3b32559e6f388b2c77b384ad0b0",
+  "validation_hash": "3499e2687b0c6903d01885eba097d9f57da6d0bf22e1e28ce13f89e22f4bd2ee",
+  "target_panel_hash": "2a7898e60401f667e9549f0eff92ed3d7aef4680a85ce9cb3e43281613908ed1",
+  "masks_hash": "9b8964407f4fc5b467ba75aabeea7758fceebea3c1a7402baca28eb49d5cb449",
+  "policies": [
+    "carry_all",
+    "reset_first_three",
+    "reset_last_three",
+    "reset_all"
+  ],
+  "threads": 4,
+  "batch": 16,
+  "torch": "2.7.1+cu118",
+  "numpy": "2.4.4",
+  "records": [
+    {
+      "model": 42,
+      "pack_hash": "fc65ae72adb39ea35401000a7e5f585c22888b4129689b26111ca3907ecb9dee",
+      "calls_in_record_units": 3486,
+      "min_threshold_gap": 4.342604054130561e-11,
+      "near_thresholds": 0,
+      "corrected_floors": 0,
+      "min_score_lead": 0.002933683746018545,
+      "max_reset_score_difference": 1.4210854715202004e-14,
+      "seconds": 66.79398210000363
+    },
+    {
+      "model": 123,
+      "pack_hash": "34d3b0548d9e7337c89f3513b0389e87db44878525fc882a2213be769ed740b9",
+      "calls_in_record_units": 3486,
+      "min_threshold_gap": 1.1424710066876287e-09,
+      "near_thresholds": 0,
+      "corrected_floors": 0,
+      "min_score_lead": 0.00024743215046385547,
+      "max_reset_score_difference": 1.4210854715202004e-14,
+      "seconds": 55.98007589997724
+    },
+    {
+      "model": 999,
+      "pack_hash": "71231dde58dc4d66ae035819af2c41e843c907d51a03daf5b0fb2a76334740c8",
+      "calls_in_record_units": 3486,
+      "min_threshold_gap": 4.1521008853351304e-11,
+      "near_thresholds": 0,
+      "corrected_floors": 0,
+      "min_score_lead": 0.00039343573205208315,
+      "max_reset_score_difference": 1.7763568394002505e-14,
+      "seconds": 50.25249509999412
+    }
+  ],
+  "elapsed_seconds": 173.80855590000283,
+  "changed_counts": [
+    85,
+    40,
+    89,
+    0
+  ]
+}

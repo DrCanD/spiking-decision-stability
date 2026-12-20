@@ -1,0 +1,14 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "checked": [
+    "affine_box",
+    "independent_count",
+    "one_stage",
+    "any_depth",
+    "strict_margin",
+    "nested_witness",
+    "prefix_linear"
+  ],
+  "sha256": "99e4bbd90162a6454e86f7bb867856fd0a4e7c9b38bccd05581d0535910bfdb2",
+  "mathlib_manifest": "5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752"
+}

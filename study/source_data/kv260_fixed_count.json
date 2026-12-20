@@ -1,0 +1,15 @@
+{
+  "records": 2264,
+  "certified": 2146,
+  "strictly_defeated": 118,
+  "unknown": 0,
+  "count_fixed": true,
+  "record5": {
+    "center": 5,
+    "target": 18,
+    "replay": 18,
+    "label": 5,
+    "lead": -206213,
+    "bound": -209528.7251882553
+  }
+}

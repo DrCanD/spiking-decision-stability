@@ -1,0 +1,17 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "base_sha": "8270369956F4C003875ECD9956C2DFB4F28F5A70A7FBB1551F193A1AF54A3717",
+  "source_sha": "71B512EC59DFC7AE759C7DDF6B4C84F6665E8DD6C0CDD2C34CED03E3D1F29AAE",
+  "manifest_sha": "5C6421B650BC87A2427A892A39E5522DC44543CA4AC1BD6E9F08D536C044A752",
+  "log_sha": "E7E10E512491EB9B7A9BA94D3CC060568A0BDFC203552A63F587D959B80B140A",
+  "checked": [
+    "'SignedLIF.leftSpike_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.limitStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.radius_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.limit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.high_max' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.select_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.unit_min' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.unit_class_test' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

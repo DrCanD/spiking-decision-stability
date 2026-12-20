@@ -1,0 +1,15 @@
+model,mode,n,any_predecessor_change,changes_with_order
+ltb,first,5000,1329,1261
+ltb,last,5000,140,136
+ltb,all,5000,3696,3639
+ltb,proj,5000,8,8
+robust,first,5000,1509,1425
+robust,last,5000,209,198
+robust,all,5000,3821,3757
+robust,proj,5000,16,13
+deep_results,first,5000,1389,1305
+deep_results,last,5000,810,777
+deep_results,all,5000,3556,3513
+deep_fp32,first,5000,1374,1288
+deep_fp32,last,5000,800,775
+deep_fp32,all,5000,3570,3531

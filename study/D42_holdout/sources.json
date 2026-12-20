@@ -1,0 +1,18 @@
+{
+  "PROTOCOL.md": "b092f2ede10ed55f8b82dc0cc8d40a61901ea0f33feed92614c4d5cd946fef79",
+  "SSC_123.npz": "34d3b0548d9e7337c89f3513b0389e87db44878525fc882a2213be769ed740b9",
+  "SSC_42.npz": "fc65ae72adb39ea35401000a7e5f585c22888b4129689b26111ca3907ecb9dee",
+  "SSC_999.npz": "71231dde58dc4d66ae035819af2c41e843c907d51a03daf5b0fb2a76334740c8",
+  "frozen.json": "09b6dd953fc8dc479c31067337d07235ef974779f84331b711fa3de6de6aec42",
+  "main/SSC_123/raw.npz": "9243d803fdbdd78ef09b29935e58e785d6ef7649a8ddc1909c6af3f5c17ce04e",
+  "main/SSC_123/run.json": "ec545eaa25b96558f5fc21396904fbdc86f0b08d6453b5b18f496f6dc204dc6c",
+  "main/SSC_123/validation.json": "62e9a74398a51385e67af61ab775254ae37ffa2cda499ce2ec47f5ab65f1b0f9",
+  "main/SSC_42/raw.npz": "8a93ec67bdb2dfc7e14e6e6c451ddb4eb50c78b0de37861dcf71fadca8b875dd",
+  "main/SSC_42/run.json": "994f3dbf2d6ac09c85baa5e3d4a520cf47d005c74e57d467d70acb0a5e4118b9",
+  "main/SSC_42/validation.json": "1f6804e3af86f3c6be5b63f0427f7c928ef1a398ff565b94d353978cbb0df25f",
+  "main/SSC_999/raw.npz": "a5d0536a3fc3c7402af85b9728f0dea3eabf9f4f4639a1eb540d1e8dfb7bc884",
+  "main/SSC_999/run.json": "a64dc24e57c40b6866f6aba4a1a552805d32ce62748c154d6b819de4d980030f",
+  "main/SSC_999/validation.json": "c5aec70b11a44fe5e7ef8af30cc6a95e3c8a73e555c7276d185e8687d593eeda",
+  "panel.npz": "2a7898e60401f667e9549f0eff92ed3d7aef4680a85ce9cb3e43281613908ed1",
+  "ssc_kisi_kayitlari.npz": "83a529354c98454f10a3a895c65997b5b192300b7f19d0d32cc3949faa9bc7a9"
+}

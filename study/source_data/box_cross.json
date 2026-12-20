@@ -1,0 +1,38 @@
+[
+  {
+    "k": "tf",
+    "targets": 5000,
+    "a100_safe": 236,
+    "pc_safe": 236,
+    "both_safe": 236,
+    "a100_only_safe": 0,
+    "pc_only_safe": 0,
+    "same_reference": 5000,
+    "same_box_rival": 4999,
+    "same_worst_class": 4999,
+    "a100_safe_correct": 236,
+    "a100_grid_total_changes": 1918302,
+    "a100_grid_unstable": 2634,
+    "a100_box_only": 2130,
+    "a100_grid_violations": 0,
+    "a100_replayed": 4764
+  },
+  {
+    "k": "fp",
+    "targets": 5000,
+    "a100_safe": 232,
+    "pc_safe": 232,
+    "both_safe": 232,
+    "a100_only_safe": 0,
+    "pc_only_safe": 0,
+    "same_reference": 5000,
+    "same_box_rival": 4992,
+    "same_worst_class": 4992,
+    "a100_safe_correct": 232,
+    "a100_grid_total_changes": 1917416,
+    "a100_grid_unstable": 2625,
+    "a100_box_only": 2143,
+    "a100_grid_violations": 0,
+    "a100_replayed": 4768
+  }
+]

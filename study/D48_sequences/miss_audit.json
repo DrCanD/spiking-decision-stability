@@ -1,0 +1,15 @@
+{
+  "exploratory": true,
+  "order_seed": 93534,
+  "model_seed": 42,
+  "prior_commands": 6,
+  "reset_prefix_and_recorded_prefixes_passed": 65,
+  "total_prefixes": 65,
+  "reset_margin": 6.1545556361068465,
+  "stream_margin": 0.26585575345809076,
+  "reset_score_error": 7.105427357601002e-15,
+  "max_stream_score_error": 1.4210854715202004e-14,
+  "decision_changed": true,
+  "min_threshold_gap": 1.8444068361489485e-07,
+  "near_thresholds": 0
+}

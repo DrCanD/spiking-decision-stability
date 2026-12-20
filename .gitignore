@@ -1,0 +1,32 @@
+# Local environments and build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.lake/
+*.olean
+*.ilean
+*.log
+*.asv
+.env
+.env.*
+.vscode/
+.idea/
+
+# Private inputs and training outputs
+/raw/
+/checkpoints/
+/outputs/
+/data_local/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.h5
+*.hdf5
+*.wav
+*.pem
+*.key

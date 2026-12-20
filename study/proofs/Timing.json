@@ -1,0 +1,25 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "checked": [
+    "center_kept",
+    "keep_interval",
+    "first_kept",
+    "unchanged_total",
+    "constant_readout",
+    "cut_kept",
+    "last_cell",
+    "constrained_minimum",
+    "relaxation",
+    "two_sided",
+    "fixed_family",
+    "family_bounds"
+  ],
+  "deps": {
+    "Rounding": "620777379ee892c3800a3c046cf1ccd96405e2254deed8c8f90e10278e9ebb59",
+    "Sharp": "5a9d4bdb1b51e3296ad2cfb3bdd8cfcb643ae914cdea343d5cb48189d1ee18fe",
+    "Offset": "40f2414dfd0b4cc88c81b8c2b6abb209efc4caa9f9b0927f5d89c97953b97d69",
+    "OffsetFamily": "e925ede102925878f89ebf82b41b4e07e16a3f5fa4324a0bf2637a7b2e3a9e2c"
+  },
+  "sha256": "8736799e6318e034c0f0e71ccb15892bb2729629d5160bd4ffd893ad33298e98",
+  "mathlib_manifest": "5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752"
+}

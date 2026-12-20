@@ -1,0 +1,8 @@
+'SignedLIF.leftSpike_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedLIF.limitStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedLIF.radius_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedLIF.limit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedLIF.high_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedLIF.select_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedLIF.unit_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedLIF.unit_class_test' depends on axioms: [propext, Classical.choice, Quot.sound]

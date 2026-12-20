@@ -1,0 +1,134 @@
+{
+  "sha256": "ef7de6ed2845e0ad0cfdd58e613aedeaa9f7071cfd9f2c7d1c31faef42aa868b",
+  "results": [
+    {
+      "seed": 42,
+      "source": "NVIDIA A100-SXM4-40GB",
+      "seconds": 105.72896299300191,
+      "local_seconds": 209.78526009991765,
+      "n_direct": 32370,
+      "n_score": 1132950,
+      "bitwise_scores": true,
+      "n_start_nonzero": 0,
+      "n_start": 393216,
+      "n_screen_nonzero": 20003,
+      "max_screen_diff": 1.4210854715202004e-14,
+      "different_arrays": {
+        "path": 0,
+        "verdict": 0,
+        "rival": 0,
+        "minimum": 0,
+        "integer_replay": 0
+      },
+      "direct_diff": 0,
+      "center": {
+        "different_family_calls": 0,
+        "changed_at_pool_sizes": {
+          "1": 0,
+          "4": 0,
+          "16": 0,
+          "64": 0
+        }
+      },
+      "mf": {
+        "different_family_calls": 0,
+        "changed_at_pool_sizes": {
+          "1": 0,
+          "4": 0,
+          "16": 0,
+          "64": 0
+        }
+      },
+      "alternative_winner_diff": 0,
+      "different_breakpoint_codes": 0,
+      "max_start_diff": 0.0,
+      "max_score_diff": 0.0
+    },
+    {
+      "seed": 123,
+      "source": "NVIDIA A100-SXM4-40GB",
+      "seconds": 103.77239465800085,
+      "local_seconds": 213.3058827999048,
+      "n_direct": 32370,
+      "n_score": 1132950,
+      "bitwise_scores": true,
+      "n_start_nonzero": 9,
+      "n_start": 393216,
+      "n_screen_nonzero": 20149,
+      "max_screen_diff": 1.4210854715202004e-14,
+      "different_arrays": {
+        "path": 0,
+        "verdict": 0,
+        "rival": 0,
+        "minimum": 0,
+        "integer_replay": 0
+      },
+      "direct_diff": 0,
+      "center": {
+        "different_family_calls": 0,
+        "changed_at_pool_sizes": {
+          "1": 0,
+          "4": 0,
+          "16": 0,
+          "64": 0
+        }
+      },
+      "mf": {
+        "different_family_calls": 0,
+        "changed_at_pool_sizes": {
+          "1": 0,
+          "4": 0,
+          "16": 0,
+          "64": 0
+        }
+      },
+      "alternative_winner_diff": 0,
+      "different_breakpoint_codes": 0,
+      "max_start_diff": 1.7763568394002505e-15,
+      "max_score_diff": 0.0
+    },
+    {
+      "seed": 999,
+      "source": "NVIDIA A100-SXM4-40GB",
+      "seconds": 102.92480080899986,
+      "local_seconds": 216.28791030007415,
+      "n_direct": 32370,
+      "n_score": 1132950,
+      "bitwise_scores": true,
+      "n_start_nonzero": 0,
+      "n_start": 393216,
+      "n_screen_nonzero": 20241,
+      "max_screen_diff": 1.4210854715202004e-14,
+      "different_arrays": {
+        "path": 0,
+        "verdict": 0,
+        "rival": 0,
+        "minimum": 0,
+        "integer_replay": 0
+      },
+      "direct_diff": 0,
+      "center": {
+        "different_family_calls": 0,
+        "changed_at_pool_sizes": {
+          "1": 0,
+          "4": 0,
+          "16": 0,
+          "64": 0
+        }
+      },
+      "mf": {
+        "different_family_calls": 0,
+        "changed_at_pool_sizes": {
+          "1": 0,
+          "4": 0,
+          "16": 0,
+          "64": 0
+        }
+      },
+      "alternative_winner_diff": 0,
+      "different_breakpoint_codes": 0,
+      "max_start_diff": 0.0,
+      "max_score_diff": 0.0
+    }
+  ]
+}

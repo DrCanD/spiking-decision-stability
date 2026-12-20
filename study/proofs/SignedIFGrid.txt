@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'SignedIFGrid.real_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedIFGrid.mono_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedIFGrid.mono_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedIFGrid.bounded_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedIFGrid.exact_min' depends on axioms: [propext, Classical.choice, Quot.sound]

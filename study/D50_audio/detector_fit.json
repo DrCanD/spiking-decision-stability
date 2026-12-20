@@ -1,0 +1,9 @@
+{
+  "file_sha256": "c8712c1e848259f0468b521690b005ecf78904df68469040dbc660b44e540788",
+  "code_sha256": "280db6cbb1f0e0d9d93dcb5637afb26f3b16d1b494f54eb9018964380965c76c",
+  "protocol": "0afb6b7093b6e97038d88deb88c3d0b430c0f28084c308a76e52a4291d4a166f",
+  "python": "3.12.3",
+  "numpy": "2.4.4",
+  "torch": "2.7.1+cu118",
+  "h5py": "3.14.0"
+}

@@ -1,0 +1,7 @@
+condition,order,targets,starts,min_depth,median_depth,max_depth,changed,missed_family,missed_combined_reset,missed_combined_mf
+mixed,93532,1494,0,53,9761.50000000,20371,83,0,0,0
+mixed,93533,1494,0,4,11082.00000000,20335,93,0,0,0
+mixed,93534,1494,0,33,10779.50000000,20376,85,0,0,0
+speaker,93532,1494,129,0,13.00000000,180,85,0,0,0
+speaker,93533,1494,126,0,14.00000000,252,77,0,0,0
+speaker,93534,1494,135,0,14.00000000,142,70,1,1,0

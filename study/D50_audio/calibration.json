@@ -1,0 +1,36 @@
+{
+  "triggers": {
+    "threshold": 0.2,
+    "R": 7,
+    "tokens": 6230,
+    "count_error": 324,
+    "equal": 1267
+  },
+  "buffers": {
+    "L": 16,
+    "d": 4,
+    "tokens": 6230,
+    "exact": 161,
+    "edits": 3279,
+    "matches": 3236
+  },
+  "reference_symbols": 6468,
+  "records": 1540,
+  "ctc": [
+    992,
+    801,
+    5760,
+    241,
+    467,
+    93
+  ],
+  "validation_max_discrepancy": 2.9294018841774516e-06,
+  "causal_max_discrepancy": 8.940696716308594e-07,
+  "detector": "c8712c1e848259f0468b521690b005ecf78904df68469040dbc660b44e540788",
+  "files": {
+    "protocol.md": "0afb6b7093b6e97038d88deb88c3d0b430c0f28084c308a76e52a4291d4a166f",
+    "trigger.py": "280db6cbb1f0e0d9d93dcb5637afb26f3b16d1b494f54eb9018964380965c76c",
+    "frozen.py": "924ca918ecc3a406d4bce9378f64223624b148b4364c0c09663ad48987d6bbd9",
+    "segment.py": "5e54c0b31c5dad0ce019427345a063fef512ccedfe2a515c9918ce1cefe21c8d"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "n": 128,
+  "k": 4,
+  "rows": 512,
+  "threads": 4,
+  "batch": 64,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "reference": "center",
+  "trials": [
+    {
+      "mode": "direct",
+      "seconds": 2.7211992000229657,
+      "exact_rows": 0
+    },
+    {
+      "mode": "screen",
+      "seconds": 5.724943700013682,
+      "exact_rows": 168
+    },
+    {
+      "mode": "exact",
+      "seconds": 8.552071399986744,
+      "exact_rows": 512
+    },
+    {
+      "mode": "screen",
+      "seconds": 6.164239800069481,
+      "exact_rows": 168
+    },
+    {
+      "mode": "exact",
+      "seconds": 10.633338799932972,
+      "exact_rows": 512
+    },
+    {
+      "mode": "direct",
+      "seconds": 5.4827515000943094,
+      "exact_rows": 0
+    },
+    {
+      "mode": "exact",
+      "seconds": 10.461142000043765,
+      "exact_rows": 512
+    },
+    {
+      "mode": "direct",
+      "seconds": 2.8345251998398453,
+      "exact_rows": 0
+    },
+    {
+      "mode": "screen",
+      "seconds": 4.4337997999973595,
+      "exact_rows": 168
+    }
+  ],
+  "median_s": {
+    "direct": 2.8345251998398453,
+    "screen": 5.724943700013682,
+    "exact": 10.461142000043765
+  },
+  "relative_to_exact": 1.8272916814917783,
+  "screen_over_matched": 2.019718752310669,
+  "scope": "Two warm input batches with a common first-layer probability cache. Median of three synchronized resident repeats after one warm-up per method. Excludes predecessor preparation, file I/O and extra full input witness audit. Includes GPU-CPU output transport. Exact and screened searches include both independent sweeps."
+}

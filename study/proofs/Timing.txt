@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'Timing.center_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.keep_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.first_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.unchanged_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.constant_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.cut_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.last_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.constrained_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.relaxation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.fixed_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timing.family_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

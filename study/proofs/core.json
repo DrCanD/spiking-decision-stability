@@ -1,0 +1,573 @@
+{
+  "lean": "4.19.0",
+  "revisions": {
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "warnings_as_errors": true,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": {
+    "SingleScan.lean": "31f8ca16d3685048746ff85be2ec1ce6f01191c428875d837af3a7448f7c185a",
+    "IntegerRounding.lean": "1224f59275f49339c7bbc76c8636295b49d88b5f47db7fdc64b025bbc591f2ff",
+    "Rounding.lean": "620777379ee892c3800a3c046cf1ccd96405e2254deed8c8f90e10278e9ebb59",
+    "Sharp.lean": "5a9d4bdb1b51e3296ad2cfb3bdd8cfcb643ae914cdea343d5cb48189d1ee18fe",
+    "PathIntegral.lean": "a5a0991b343b3a7ff89d530c912dfc4afbd7715d92cd8c8832d7dbf8fce6f141",
+    "Margin.lean": "d1dc1afb0872fdd7308c20e8ff82df7e52079b5fdb2b4820c815d62712d3132f",
+    "Conditional.lean": "cb3d3cfe458a12ff39e7adcfeded945ef031a2d7f343942e2530cb9a65cdd819",
+    "Receivers.lean": "ec9485bb5a5c04c5de3ff47ad2baff2ad4f99e86a858c0973a28df92fc4d4f9f",
+    "Offset.lean": "40f2414dfd0b4cc88c81b8c2b6abb209efc4caa9f9b0927f5d89c97953b97d69",
+    "OffsetSharp.lean": "acb02f7ea211033a8e488833330438be48031ae8f7622243378111070e31e54e",
+    "OffsetFamily.lean": "e925ede102925878f89ebf82b41b4e07e16a3f5fa4324a0bf2637a7b2e3a9e2c",
+    "ZeroStart.lean": "21521f1931f7419eb79a879b18b4fd035fefbd5f849920f81b76201925de2059",
+    "CounterBudget.lean": "21480d75d34595f12962873e3b7c3f048d44f31bf65f933a017941b3f2bc71e2",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "b96cdf571a4a02737f1849bf5a7bb1530b4bf16376bc482191d7e682dc5a142f"
+  },
+  "verified": {
+    "SingleScan.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "ClearScan.forward_value": [],
+        "ClearScan.input_count": [],
+        "ClearScan.carry_identity": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ClearScan.one_step": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ClearScan.block_identity": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ClearScan.clear_unit_step": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ClearScan.affine": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ClearScan.two_blocks": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntegerRounding.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "IntegerRounding.step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntegerRounding.prefixConsistency": [
+          "propext"
+        ],
+        "IntegerRounding.conserved": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntegerRounding.rounding": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntegerRounding.everyPrefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntegerRounding.dense_eq_active": [
+          "propext"
+        ]
+      }
+    },
+    "Rounding.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.cumulative_succ": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.rounding_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.roundingError_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.roundingError_diff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.roundingError_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.roundingError_abs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.rounding_tie": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.roundedSpike_binary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.roundedSpike_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.rounding_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Sharp.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.variation_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.weighted_error_identity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.weighted_error_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.rounded_summation_by_parts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.rounded_weighted_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.interior_errors_achievable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.attainable_scaled_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.sharp_isLUB": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.sharp_weighted_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PathIntegral.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "PathIntegral.coordinate_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PathIntegral.line_derivative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PathIntegral.margin_derivative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PathIntegral.continuous_component": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PathIntegral.margin_change": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Margin.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.pathRow_end": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.layer_change": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.layer_variation_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.path_variation_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.unique_winner": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Conditional.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.conditional_winner": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.full_implies_conditional": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Receivers.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.monotone_row_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.mean_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.mean_sharp_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.terminal_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.terminal_sharp_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.mean_rounding_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.mean_eight_decision": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.quarter_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.quarter_spikes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.receiver_example": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Offset.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.offset_half": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_error_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_binary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_summation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.jumps_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.first_le_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.centered_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.centered_row_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_weighted_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.uniform_row_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.uniform_margin_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.double_budget_winner": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OffsetSharp.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.offset_errors_achievable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_attainable_scaled": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_attainable_abs_scaled": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.half_limit_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_signed_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_sharp_isLUB": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.sharp_offset_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OffsetFamily.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.threshold_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.threshold_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.threshold_jump_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.zero_candidate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.candidate_valid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.threshold_representative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.row_minimum_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.independent_minimum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.independent_infimum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_winner_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.offset_rival_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ZeroStart.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.zero_start_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.total_prefix_excess": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.zero_start_optimal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.certified_zero_start": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CounterBudget.lean": {
+      "exit_status": 0,
+      "theorems": {
+        "CRISP.top_sum_dominates": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.counter_loss_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.loss_on_changed_subset": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.subset_loss_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.largest_counter_loss": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CRISP.strict_reversal_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "theorems_checked": 97,
+  "scope": "Filtered historical verification receipt for the files included here. The older standalone package is omitted."
+}

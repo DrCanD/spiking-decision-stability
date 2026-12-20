@@ -1,0 +1,86 @@
+{
+  "target_count": 498,
+  "sample_seeds": [
+    42,
+    123,
+    999
+  ],
+  "order_seeds": [
+    93532,
+    93533,
+    93534
+  ],
+  "test_sha256": "aca27b0dbec18315d70c60bc910fd47e28f3814f4f7f595f024c895ed2140fe9",
+  "D32_index_map_sha256": "2a7898e60401f667e9549f0eff92ed3d7aef4680a85ce9cb3e43281613908ed1",
+  "D42_panel_sha256": "6cbf5957adad7b75e835bfb3ddf3d911f902565c2b537b850f20f6154964cdd5",
+  "networks": [
+    {
+      "seed": 42,
+      "source_sha256": "2ea7ed5651261ee2aa6ddbaffe9fed3098bc59ee03265bd2e46fbca50782d142",
+      "model_sha256": "e574db4e58a65331d926ec9692a4e67f3b36901f4138ba58cb8750b8d885d525",
+      "source_precision": "float64",
+      "rounded_max_absolute_difference": 0.0,
+      "rounded_class_mismatches": 0,
+      "mf_max_absolute_difference": 0.0,
+      "mf_class_mismatches": 0,
+      "stream_sha256": {
+        "all_mixed_93532": "5256f2a111928aed4255429fc5c8176f4cd622bdd945b178a5396cfcd751cb49",
+        "all_mixed_93533": "fb9c113cc7718d9f66cc120c2f19abb07a170aab413f1a50a893a6e921538ef7",
+        "all_mixed_93534": "98a9a4d3978b180b6e7227db818e14e2c9fd528226ca8069e016e6a20e37ee9e",
+        "all_speaker_93532": "5c5f11228cf02659ac094da9a758284405232ae3e9b6b1ad676ac2cf9ca37380",
+        "all_speaker_93533": "10213f1701c21068092c81c218abc04ed1b78fb92cb72fb40db3d98bcac018dd",
+        "all_speaker_93534": "f713675e81412a04203b334a593c82c811bde4bf4f3b0cf0ca49ab1e0197ca30"
+      }
+    },
+    {
+      "seed": 123,
+      "source_sha256": "f8f235f31d554e48d9fcd9f0ce2a15eb05cdd9abc3e6d7bdbcd55c505d2560da",
+      "model_sha256": "42cb9ab911cddb3d2091e53c28330ae83f9e5e95e555088554c020cf8bd6534a",
+      "source_precision": "float64",
+      "rounded_max_absolute_difference": 0.0,
+      "rounded_class_mismatches": 0,
+      "mf_max_absolute_difference": 0.0,
+      "mf_class_mismatches": 0,
+      "stream_sha256": {
+        "all_mixed_93532": "003dd1b8bfbc44d89d22913e1c12f398cabc8a89d08627683e51219b9da85d68",
+        "all_mixed_93533": "ca40e6d60875caae94c1f126f528fb4929a6098ee4d4f44a04a8f4b3db00e369",
+        "all_mixed_93534": "4a8aa4dec442a8866d18111ab7183d1fe1dbb8e2c7f7195e1f49bad6e900ca7d",
+        "all_speaker_93532": "0685b5a0d7692f97abe4bc00327d28338554d852f649bf45a4281b642b3258b6",
+        "all_speaker_93533": "49315ed5008e8e4fc96319d2fbfbf3349c5c07649728d24e7daece4307d3ba58",
+        "all_speaker_93534": "46e4cb028c29b81f435e4d2843697010202513da9aa9be2f12a783986d41e13d"
+      }
+    },
+    {
+      "seed": 999,
+      "source_sha256": "099a2a1971e91425c9fb755e9c840a6c9d87a0796e4339a15171e8d6159b2a93",
+      "model_sha256": "2055daef8d4ef64b03613bc8dfed43082453c6805eb16eb927ce63be27e0d776",
+      "source_precision": "float64",
+      "rounded_max_absolute_difference": 0.0,
+      "rounded_class_mismatches": 0,
+      "mf_max_absolute_difference": 0.0,
+      "mf_class_mismatches": 0,
+      "stream_sha256": {
+        "all_mixed_93532": "8e035372ec5c7a0680c731ff69b964ec09a277a5ae71546cc9fe4dec2ff48d1e",
+        "all_mixed_93533": "873417fae4d42f6279767a933fb03528a123dfacb7267bc66130a1f39cd170e4",
+        "all_mixed_93534": "5b17af74dbc527a23f948d2abf9bdbbb2f38c949a147815e3ca5a47de98d7eda",
+        "all_speaker_93532": "ef785d3a978c4d6e01d34fc277e98e1cc3b52cbaa7f90f6a625cf9e822ecb564",
+        "all_speaker_93533": "97e4269c8d3226b223889991a5e5026fe725a9e2183975a98c5d76fe9184575c",
+        "all_speaker_93534": "b5461ec6ffa369de2d77e712c7d81192d1a4074bfaf7a13da08bed1b53b050a5"
+      }
+    }
+  ],
+  "aggregate_counts": {
+    "mixed": {
+      "presentations": 183438,
+      "changed": 10765,
+      "starts": 9,
+      "correct": 151706
+    },
+    "speaker": {
+      "presentations": 183438,
+      "changed": 10491,
+      "starts": 4482,
+      "correct": 151707
+    }
+  }
+}

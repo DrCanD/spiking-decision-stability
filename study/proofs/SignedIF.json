@@ -1,0 +1,20 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha": "AD9CE59289B729C177A119C27284C7542732BEC406D00B489DC802D02C0283F1",
+  "manifest_sha": "5C6421B650BC87A2427A892A39E5522DC44543CA4AC1BD6E9F08D536C044A752",
+  "log_sha": "F6A725CAF4C03CD61339A2ADC8A528E976DA4080CD50AD5BD9FB4F832F985D3B",
+  "checked": [
+    "'SignedIF.attained_high' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.constant_readout' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.membrane_balance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.spike_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.endpoint_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.independent_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.grid_gap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.last_interval' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.half_open_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.count_spread' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedIF.count_difference' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

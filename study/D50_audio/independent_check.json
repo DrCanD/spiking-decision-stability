@@ -1,0 +1,44 @@
+{
+  "raw_sha256": "e74371fa81c8bd4192924681fb165fce147c3205f611412b498983c62f3d1fe3",
+  "splits": {
+    "train": {
+      "recordings": 8621,
+      "speakers": 112,
+      "per_speaker": {
+        "77": 109,
+        "76": 3
+      },
+      "length": {
+        "1": 2463,
+        "4": 1232,
+        "5": 1231,
+        "3": 1232,
+        "7": 1231,
+        "2": 1232
+      }
+    },
+    "test": {
+      "recordings": 8697,
+      "speakers": 113,
+      "per_speaker": {
+        "76": 4,
+        "77": 109
+      },
+      "length": {
+        "1": 2486,
+        "2": 1242,
+        "4": 1242,
+        "7": 1242,
+        "5": 1243,
+        "3": 1242
+      }
+    }
+  },
+  "duplicates": {},
+  "utterances_checked": 113,
+  "windows_checked": 443,
+  "networks_checked": 13,
+  "masks_per_network": 12,
+  "paired_decisions": 69108,
+  "mismatches": 0
+}

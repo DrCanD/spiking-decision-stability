@@ -1,0 +1,96 @@
+{
+  "ltb": {
+    "1": {
+      "offgrid_current": 0,
+      "offgrid_raw": 0,
+      "matched_different_decisions": 0,
+      "matched_max_abs": 9.1552734375e-05,
+      "mincurrent": -2.6298601627349854,
+      "maxcurrent": 3.2930760383605957,
+      "timing": {
+        "fetch": 1.0304500008933246,
+        "integer": 9.896881500259042,
+        "hybrid_fp32": 2.9192449001129717,
+        "matched_fp32": 2.931863999227062
+      },
+      "seconds": 16.817920400062576
+    },
+    "2": {
+      "offgrid_current": 2,
+      "offgrid_raw": 0,
+      "matched_different_decisions": 0,
+      "matched_max_abs": 6.103515625e-05,
+      "mincurrent": -2.860020637512207,
+      "maxcurrent": 2.823768138885498,
+      "timing": {
+        "fetch": 2.23132409946993,
+        "integer": 11.735708399675786,
+        "hybrid_fp32": 3.4997904007323086,
+        "matched_fp32": 3.5495158010162413
+      },
+      "seconds": 21.048616399988532
+    },
+    "3": {
+      "offgrid_current": 2,
+      "offgrid_raw": 0,
+      "matched_different_decisions": 0,
+      "matched_max_abs": 6.103515625e-05,
+      "mincurrent": -2.149510145187378,
+      "maxcurrent": 2.979044198989868,
+      "timing": {
+        "fetch": 2.7176793995313346,
+        "integer": 12.746177099645138,
+        "hybrid_fp32": 3.9788877989631146,
+        "matched_fp32": 4.000077800126746
+      },
+      "seconds": 23.472467800136656
+    }
+  },
+  "robust": {
+    "1": {
+      "offgrid_current": 0,
+      "offgrid_raw": 0,
+      "matched_different_decisions": 0,
+      "matched_max_abs": 6.103515625e-05,
+      "mincurrent": -2.372840404510498,
+      "maxcurrent": 2.943267345428467,
+      "timing": {
+        "fetch": 2.3990634011570364,
+        "integer": 9.823407999239862,
+        "hybrid_fp32": 1.8888873988762498,
+        "matched_fp32": 1.873395600123331
+      },
+      "seconds": 16.02305470011197
+    },
+    "2": {
+      "offgrid_current": 1,
+      "offgrid_raw": 0,
+      "matched_different_decisions": 0,
+      "matched_max_abs": 6.103515625e-05,
+      "mincurrent": -2.305166721343994,
+      "maxcurrent": 2.6504602432250977,
+      "timing": {
+        "fetch": 2.4091155000496656,
+        "integer": 9.201569199562073,
+        "hybrid_fp32": 1.7409247010946274,
+        "matched_fp32": 1.718563900794834
+      },
+      "seconds": 15.099239100003615
+    },
+    "3": {
+      "offgrid_current": 0,
+      "offgrid_raw": 0,
+      "matched_different_decisions": 0,
+      "matched_max_abs": 9.1552734375e-05,
+      "mincurrent": -2.8117215633392334,
+      "maxcurrent": 2.4094576835632324,
+      "timing": {
+        "fetch": 2.925817700335756,
+        "integer": 12.873121699783951,
+        "hybrid_fp32": 2.663091999711469,
+        "matched_fp32": 2.615875100251287
+      },
+      "seconds": 21.10873939981684
+    }
+  }
+}

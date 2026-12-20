@@ -1,0 +1,4 @@
+policy,reference,n,policy_changed,reference_changed,both,policy_only,reference_only,change_rate_difference_pp,difference_lo,difference_hi
+reset_first_three,reset_last_three,1494,40,89,17,23,72,-3.27978581,-4.61847390,-2.00803213
+reset_first_three,carry_all,1494,40,85,22,18,63,-3.01204819,-4.21686747,-1.87416332
+reset_last_three,carry_all,1494,89,85,70,19,15,0.26773762,-0.40160643,0.93708166

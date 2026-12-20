@@ -1,0 +1,3 @@
+precision,target_budget,affected,caught_certificate,caught_gap,missed_gap,max_gap_selected,min_gap_omitted,changed_pairs,caught_pairs_by_gap
+tf,221,206,206,195,11,0.4460744857788086,0.4485340118408203,166192,165248
+fp,234,208,208,200,8,0.4872102737426758,0.4884376525878906,135456,134904

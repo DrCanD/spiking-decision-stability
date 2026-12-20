@@ -1,0 +1,14 @@
+{
+  "prefix": "fp",
+  "n": 10000,
+  "guaranteed": 9574,
+  "ideal_guarantees_lost_to_rounding_guard": 1,
+  "ideal_negative_also_safe": 0,
+  "neurons_diff_min": 0,
+  "neurons_diff_max": 0,
+  "not_endpoint_tight": 0,
+  "ids_lost": [
+    2037
+  ],
+  "elapsed": 23.38889790000394
+}

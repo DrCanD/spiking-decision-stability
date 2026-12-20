@@ -1,0 +1,20 @@
+{
+  "training_records": 4618,
+  "kept_records": 4297,
+  "kept_windows": 17711,
+  "all_windows": 19251,
+  "kept_speakers": 84,
+  "symbols_by_class": [
+    1574,
+    1648,
+    1529,
+    1604,
+    1627,
+    1611,
+    1640,
+    1631,
+    1592,
+    1607,
+    1648
+  ]
+}

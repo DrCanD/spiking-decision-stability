@@ -1,0 +1,115 @@
+{
+  "score_blocks_unchanged_after_overlay_check": 26,
+  "physical_run": false,
+  "center_correct": 1948,
+  "held_center_correct": 1531,
+  "held_records": 1840,
+  "all_records": 2264,
+  "fixed_vs_free_pct": 60.824742268041234,
+  "families": {
+    "free_count": {
+      "all": {
+        "n": 2264,
+        "changes": 194,
+        "pct": 8.568904593639576,
+        "correct_lost": 87,
+        "correct_gained": 56,
+        "other": 51
+      },
+      "held": {
+        "n": 1840,
+        "changes": 180,
+        "pct": 9.782608695652174,
+        "correct_lost": 77,
+        "correct_gained": 54,
+        "other": 49
+      },
+      "ties": 0,
+      "per_neuron_count_disagreements": 288048
+    },
+    "fixed_count": {
+      "all": {
+        "n": 2264,
+        "changes": 118,
+        "pct": 5.212014134275619,
+        "correct_lost": 60,
+        "correct_gained": 32,
+        "other": 26
+      },
+      "held": {
+        "n": 1840,
+        "changes": 110,
+        "pct": 5.978260869565218,
+        "correct_lost": 54,
+        "correct_gained": 30,
+        "other": 26
+      },
+      "ties": 0,
+      "per_neuron_count_disagreements": 0
+    },
+    "record5": {
+      "id": 5,
+      "held": 1,
+      "label": 5,
+      "center": 5,
+      "changed": 18,
+      "center_pair_margin": 133387,
+      "replay_pair_margin": -206213,
+      "center_last_spikes": 12277,
+      "displaced": 2062,
+      "displaced_pct": 16.795634112568216,
+      "neurons_changed": 249,
+      "neurons": 256
+    }
+  },
+  "streams": {
+    "first_ordered": {
+      "n": 2264,
+      "changes": 9,
+      "pct": 0.3975265017667844,
+      "correct_lost": 3,
+      "correct_gained": 4,
+      "other": 2
+    },
+    "first_six_orders": {
+      "changes": 63,
+      "correct_lost": 21,
+      "correct_gained": 21,
+      "other": 21,
+      "n": 11040,
+      "pct": 0.5706521739130435
+    },
+    "last_ordered": {
+      "n": 2264,
+      "changes": 2,
+      "pct": 0.08833922261484099,
+      "correct_lost": 2,
+      "correct_gained": 0,
+      "other": 0
+    },
+    "last_six_orders": {
+      "changes": 25,
+      "correct_lost": 6,
+      "correct_gained": 10,
+      "other": 9,
+      "n": 11040,
+      "pct": 0.22644927536231885
+    },
+    "both_ordered": {
+      "n": 2264,
+      "changes": 7,
+      "pct": 0.30918727915194344,
+      "correct_lost": 3,
+      "correct_gained": 3,
+      "other": 1
+    },
+    "both_six_orders": {
+      "changes": 71,
+      "correct_lost": 26,
+      "correct_gained": 20,
+      "other": 25,
+      "n": 11040,
+      "pct": 0.6431159420289855
+    }
+  }
+}

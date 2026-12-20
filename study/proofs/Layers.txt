@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'Layers.affine_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layers.independent_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layers.one_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layers.any_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layers.strict_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layers.nested_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layers.prefix_linear' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+policy,targets,predecessors,draws,sample_targets,all_targets,missed_targets,unit_interval_targets
+Raw,5000,5000,3,810,2634,1824,
+Halved,5000,5000,3,422,1542,1120,
+Clipped,5000,5000,3,76,206,130,221
+Fractional,5000,5000,3,36,97,61,

@@ -1,0 +1,2 @@
+# Offline verification of the published tables (Python 3.11 or later)
+numpy==2.4.4

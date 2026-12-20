@@ -1,0 +1,13 @@
+device,prefix,mode_a,mode_b,n_a,n_b,both,a_only,b_only,neither
+a100,tf,raw,fraction,2634,97,97,2537,0,2366
+a100,tf,raw,clip,2634,207,207,2427,0,2366
+a100,tf,raw,half,2634,1542,1542,1092,0,2366
+a100,tf,fraction,clip,97,207,97,0,110,4793
+a100,tf,fraction,half,97,1542,97,0,1445,3458
+a100,tf,clip,half,207,1542,207,0,1335,3458
+a100,fp,raw,fraction,2625,77,77,2548,0,2375
+a100,fp,raw,clip,2625,208,208,2417,0,2375
+a100,fp,raw,half,2625,1527,1527,1098,0,2375
+a100,fp,fraction,clip,77,208,77,0,131,4792
+a100,fp,fraction,half,77,1527,77,0,1450,3473
+a100,fp,clip,half,208,1527,208,0,1319,3473

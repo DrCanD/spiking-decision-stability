@@ -1,0 +1,16 @@
+{
+  "prefix": "tf",
+  "n": 10000,
+  "guaranteed": 9576,
+  "negative": 424,
+  "tie": 0,
+  "scale_bits": 84,
+  "unit_min_count_diff_fp32": 1,
+  "ideal_reset_class_diff_fp32": 0,
+  "count_increments": [
+    19228531,
+    1251469
+  ],
+  "min_abs_margin": 0.0002636952825371837,
+  "elapsed": 49.294473499991
+}

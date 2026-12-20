@@ -1,0 +1,17 @@
+{
+  "protocol": "post hoc, conditional on the 180 centre-stable adverse cases",
+  "n": 180,
+  "rival_checks": 3420,
+  "guard": 1.244610947865509e-08,
+  "min": 1,
+  "median": 47.0,
+  "max": 226,
+  "one": 1,
+  "one_to_five": 9,
+  "at_least_ten": 164,
+  "at_least_fifty": 85,
+  "at_least_hundred": 41,
+  "guarded_previous_min": 2.852020042870551e-05,
+  "guarded_replay_max": -1.9318649577826363e-06,
+  "elapsed_seconds": 20.417499700095505
+}

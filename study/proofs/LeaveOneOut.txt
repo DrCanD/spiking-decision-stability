@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'ContextCheck.unique_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContextCheck.sum_miss_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContextCheck.family_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContextCheck.matched_count_le_family_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+SHA256 LeaveOneOut.lean 9E7D49B80ADD0692044FE328F35B136CCCF7FB21E6E2148EC34D10AF26509194
+SHA256 mathlib lake-manifest.json 5C6421B650BC87A2427A892A39E5522DC44543CA4AC1BD6E9F08D536C044A752

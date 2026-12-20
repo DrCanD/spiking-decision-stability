@@ -1,0 +1,5 @@
+# Additional endpoints fixed before calculating the held-out comparisons
+
+At the primary split and its reverse, report each held-out predecessor separately. Count failures of the reset decision for any final state given that predecessor's earlier states. Also count changes from the matched six-layer carry. Use both all targets and those that passed the development check as denominators, and repeat for the ordered first 1, 4, 16, 32 and 63 histories. Report the frequency of at least one failure over the remaining panel.
+
+For those same sizes k compute exact means over all subsets of k of the 64 speakers and one different test speaker chosen uniformly. The family pass probability per target is its reset pass times C(64-b,k) / C(64,k), with b adverse prefixes. Multiply by b/(64-k) and m/(64-k) for joint family and matched failures, where m is the count of matched changes. Use the same calculation with m alone for matched checks. Check the unconditional family bound 1/(k+1). Condition only on this archived collection. The histories in a panel share targets and networks.

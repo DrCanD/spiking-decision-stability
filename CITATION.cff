@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the release used for your analysis. Cite the original datasets separately."
+type: software
+title: "Decision stability in spiking networks depends on which neurons retain state"
+authors:
+  - family-names: "Dikmen"
+    given-names: "İsmail Can"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/DrCanD/spiking-decision-stability"
+url: "https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.0"
+abstract: >-
+  Software, formal proofs and numerical evidence for testing whether the state
+  retained from an earlier input can change a spiking network's decision.
+  The package includes an exact counter example, checks of speech, image and
+  motion results, and paired measurements of four reset policies on a KV260.
+  The author's software is licensed under MIT and the original result tables
+  under CC BY 4.0.
+keywords:
+  - spiking neural networks
+  - decision stability
+  - formal verification
+  - neuromorphic computing
+  - reproducibility

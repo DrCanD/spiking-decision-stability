@@ -1,0 +1,2 @@
+device,reset_changed,status_changed,both,reset_only,status_only,neither
+a100,175,308,61,114,247,9578

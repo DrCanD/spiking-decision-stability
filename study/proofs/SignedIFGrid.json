@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "checked": [
+    "real_step",
+    "mono_step",
+    "mono_count",
+    "bounded_real",
+    "exact_min"
+  ],
+  "sha256": "0eb8507fcaf52a831bf407d74748724ec25d6ba867850802d4c87f3222ef47d5",
+  "mathlib_manifest": "5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752"
+}

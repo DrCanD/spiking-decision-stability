@@ -1,0 +1,9 @@
+mode,policy,pairs,pair_predictions_different,matched_predictions_different,reference_predictions_different,targets,both_vulnerable,pc_only,a100_only,any_vulnerability_status_difference,pc_verified,pc_diff_class
+tf,raw,25000000,2339,1,0,5000,2634,0,0,0,2634,0
+tf,fraction,25000000,310,0,0,5000,97,0,0,0,97,0
+tf,clip,25000000,470,0,0,5000,206,0,1,1,206,0
+tf,half,25000000,2309,3,0,5000,1542,0,0,0,1542,0
+fp,raw,25000000,11284,9,0,5000,2624,2,1,3,2626,0
+fp,fraction,25000000,3143,4,0,5000,75,0,2,2,75,0
+fp,clip,25000000,4691,2,0,5000,206,2,2,4,208,0
+fp,half,25000000,9881,5,0,5000,1527,1,0,1,1528,0

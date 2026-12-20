@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Verified bytes, including historic line endings, must survive any checkout.
+study/** -text
+*.npz binary
+*.npy binary
+*.pdf binary
+*.png binary
+*.fig binary

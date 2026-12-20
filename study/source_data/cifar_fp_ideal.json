@@ -1,0 +1,16 @@
+{
+  "prefix": "fp",
+  "n": 10000,
+  "guaranteed": 9575,
+  "negative": 425,
+  "tie": 0,
+  "scale_bits": 84,
+  "unit_min_count_diff_fp32": 0,
+  "ideal_reset_class_diff_fp32": 0,
+  "count_increments": [
+    19225495,
+    1254505
+  ],
+  "min_abs_margin": 2.8860866326595844e-05,
+  "elapsed": 59.3039556001313
+}

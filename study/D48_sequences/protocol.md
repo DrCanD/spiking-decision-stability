@@ -1,0 +1,15 @@
+# D48. Archived speech sequences
+
+Protocol fixed on 20 December 2026 at 11.34 UTC before examining the new intersections. D42 results and aggregate SSC stream measurements are known. This is a secondary analysis of existing predictions. Targets, networks and overall test outcomes have been examined previously. No model, simulator, threshold, duration or order will be tuned.
+
+## Source alignment
+
+Use exactly the D42 first 32 validation speakers plus the reset prefix. Check the reset and model provenance before measuring performance. Match through D32/ssc/panel.npz test IDs and the stream source ID array. Preserve seeds 42, 123, 999 in that order and all 498 test speakers, with the same target for each seed. Check that the reset decisions match, record score differences, compare weights and input provenance, order and restart conventions. Report and halt if there is a decision mismatch. Use all-layer transfer with filters reset at every boundary. The original test histories are shuffled commands. They do not form a natural continuous recording.
+
+## Fixed lists and outcomes
+
+Freeze the D42 family list of 547 targets. It flags any reversal under the reset prefix or one of the first 32 recorded prefixes and any final phase. The primary comparator flags the 294 targets with an observed matched change and fills the budget by smallest remaining reset gap. Also use the D42 combined mean-field gap list. Match the original pooled tie rule in both lists (seed then row). Evaluate both mixed and speaker-grouped orders, each with seeds 93532, 93533 and 93534. Verify the original full-panel aggregate counts and sequence starts. Reuse all three orders for every model and target.
+
+The reference is the half-phase rounded reset class. A changed presentation is a different class in one order. A changed target differs in at least one of the three orders. Report both units, with all presentations primary. Report sequence-start cases and later cases separately, retaining all eligible rows in each. For each list show the number flagged, retention, affected, caught, missed, recall and observed frequency among unflagged cases. On later or start subsets a target qualifies if at least one presentation belongs to that subset. A target may occur in both subsets. The 947 outside the family list are unflagged for follow-up. The D42 proof does not extend to these multi-command histories.
+
+Use 20,000 paired resamples of the 498 target speakers, seed 480032, NumPy default_rng multinomial draws. Each speaker carries all three networks and all three orders. Keep lists and orders fixed. Report 2.5th and 97.5th percentiles for recall, frequency among unflagged cases and recall differences (family minus comparator). These intervals describe target variation conditional on the fixed histories. The histories overlap and no presentation-level independence is assumed. Report both conditions and comparisons regardless of direction. No test of a new population, guarantee on a future history, or accuracy claim is planned.

@@ -1,0 +1,10 @@
+{
+  "n": 424,
+  "changed": 424,
+  "same_as_ideal": 424,
+  "lost": 186,
+  "gained": 134,
+  "reset_correct": 186,
+  "ids_failed": [],
+  "elapsed": 20.203624699963257
+}

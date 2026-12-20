@@ -1,0 +1,12 @@
+# Release history
+
+## [1.0.0](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.0) · 20 December 2026
+
+First public release of the decision stability study.
+
+- Reproduce the timing example with exact arithmetic and check tie handling against exhaustive enumeration.
+- Verify the speech, image and movement summaries on a CPU. Regenerate five numerical tables used by the figures.
+- Inspect the Lean statements, dependency records, MATLAB sources and the 921 sets of initial counters used for the unrestricted search.
+- Recompute the paired comparison of reset policies from 112 group measurements on the KV260.
+
+The archive excludes the input recordings, trained weights and board control software. [Reproduction guide](study/REPRODUCTION.md)

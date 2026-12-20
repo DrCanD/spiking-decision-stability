@@ -1,0 +1,38 @@
+[
+  {
+    "prefix": "tf",
+    "n": 10000,
+    "A100_correct": 8703,
+    "PC_correct": 8703,
+    "equal_all_logits": 818,
+    "equal_prediction": 10000,
+    "equal_status": 9998,
+    "equal_most_adverse_rival": 9999,
+    "A100_ideal_reset_diff": 0,
+    "A100_guaranteed": 9574,
+    "A100_negative": 426,
+    "A100_unresolved": 0,
+    "A100_replay": 426,
+    "A100_replay_against_certificate": 0,
+    "PC_guaranteed": 9576,
+    "negative_both": 424
+  },
+  {
+    "prefix": "fp",
+    "n": 10000,
+    "A100_correct": 8691,
+    "PC_correct": 8691,
+    "equal_all_logits": 779,
+    "equal_prediction": 9999,
+    "equal_status": 9995,
+    "equal_most_adverse_rival": 9994,
+    "A100_ideal_reset_diff": 0,
+    "A100_guaranteed": 9576,
+    "A100_negative": 424,
+    "A100_unresolved": 0,
+    "A100_replay": 424,
+    "A100_replay_against_certificate": 0,
+    "PC_guaranteed": 9575,
+    "negative_both": 422
+  }
+]

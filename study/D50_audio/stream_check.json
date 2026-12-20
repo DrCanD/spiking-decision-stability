@@ -1,0 +1,17 @@
+{
+  "utterances": 6211,
+  "speakers": 113,
+  "triggers": 24934,
+  "windows": 24934,
+  "prior_event_hash_collisions": 0,
+  "causal_prefix_records": 6211,
+  "symbol_permutations_checked": 6211,
+  "max_probability_difference": 7.152557373046875e-07,
+  "normalized_input_rechecks": {
+    "train": 1848,
+    "valid": 615,
+    "test": 2486
+  },
+  "inputs": "535f7a3291ee80d732dd6814182d07427e6efa1286930112213a267a71215d99",
+  "references": "c356e336797bc72698cd1815062196eefc9da9c2f5277282cffe02cda0974da3"
+}

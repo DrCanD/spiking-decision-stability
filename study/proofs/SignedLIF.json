@@ -1,0 +1,19 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha": "8270369956F4C003875ECD9956C2DFB4F28F5A70A7FBB1551F193A1AF54A3717",
+  "manifest_sha": "5C6421B650BC87A2427A892A39E5522DC44543CA4AC1BD6E9F08D536C044A752",
+  "log_sha": "3E7C2C4034EF3FCEAC3D3D45573F8DA8B41DB465FE23F049B39C13B2CE55EF9F",
+  "checked": [
+    "'SignedLIF.spike_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.lower_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.upper_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.count_difference' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.constant_readout' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.attained_max' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.endpoint_min' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.endpoint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedLIF.class_test' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

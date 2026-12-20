@@ -1,0 +1,16 @@
+{
+  "prefix": "tf",
+  "n": 10000,
+  "guaranteed": 9573,
+  "ideal_guarantees_lost_to_rounding_guard": 3,
+  "ideal_negative_also_safe": 0,
+  "neurons_diff_min": 1,
+  "neurons_diff_max": 0,
+  "not_endpoint_tight": 0,
+  "ids_lost": [
+    6969,
+    7400,
+    8357
+  ],
+  "elapsed": 26.078138899989426
+}
