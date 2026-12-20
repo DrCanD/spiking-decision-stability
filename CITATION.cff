@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the release used for your analysis. Cite the original datasets separately."
 type: software
+doi: "10.5281/zenodo.25461991"
 title: "Decision stability in spiking networks depends on which neurons retain state"
 authors:
   - family-names: "Dikmen"

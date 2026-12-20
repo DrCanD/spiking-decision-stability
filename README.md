@@ -1,6 +1,6 @@
 # Decision stability in spiking networks
 
-[![Verify study](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml) · [Release 1.0.1](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1) · [Cite the software](CITATION.cff) · [Data guide](study/source_data/README.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461991.svg)](https://doi.org/10.5281/zenodo.25461991) · [![Verify study](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml) · [Release 1.0.1](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1) · [Cite the software](CITATION.cff) · [Data guide](study/source_data/README.md)
 
 **Can the same recording get two different labels from the same network?** A speech classifier heard the word *two* after two different sequences. It answered *two* after one sequence and *six* after the other. Only the state retained from the earlier words changed.
 
@@ -50,5 +50,7 @@ In the KV260 comparison, the paired net energy difference for resetting the firs
 - [Earlier CRISP and CLEAR software](https://github.com/DrCanD/crisp-clear-training-and-deployment) documents the training and deployment framework. The state retention analyses are maintained here.
 
 ## Citation and reuse
+
+For the archived software and source tables, cite Dikmen, İ. C. (2026). *Decision stability in spiking networks depends on which neurons retain state* (Version 1.0.1). Zenodo. [10.5281/zenodo.25461991](https://doi.org/10.5281/zenodo.25461991).
 
 Use [CITATION.cff](CITATION.cff) and record the release or commit used. The author's software is available under the [MIT license](LICENSE). The author's generated numerical tables are available under [CC BY 4.0](DATA_LICENSE.md). [Third-party terms and exclusions](study/RIGHTS.md) apply to external material.

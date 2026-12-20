@@ -4,6 +4,6 @@
 
 When reusing these tables, credit the author, identify the [source release](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1), link the license and indicate changes. A suggested credit is
 
-> İsmail Can Dikmen (2026). Tables accompanying *Decision stability in spiking networks depends on which neurons retain state*, v1.0.1. https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1. CC BY 4.0.
+> İsmail Can Dikmen (2026). Tables accompanying *Decision stability in spiking networks depends on which neurons retain state*, v1.0.1. https://doi.org/10.5281/zenodo.25461991. CC BY 4.0.
 
 This grant covers the author's generated result tables, including numerical tables used by the MATLAB figures. The [MIT license](LICENSE) covers the author's software and associated documentation. Original recordings, third-party datasets, model weights, third-party software and fonts remain subject to their respective terms. See [scope and input requirements](study/RIGHTS.md) before reusing other material.

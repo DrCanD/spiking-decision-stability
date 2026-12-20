@@ -1,6 +1,6 @@
 # Release history
 
-## [1.0.1](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1) · 20 December 2026
+## [1.0.1](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1) · 20 December 2026 · [Zenodo record](https://doi.org/10.5281/zenodo.25461991)
 
 This archival release adds Zenodo metadata and pins the earlier software citation to version 2.0.0. All study files, verification scripts and examples are unchanged from 1.0.0.
 
