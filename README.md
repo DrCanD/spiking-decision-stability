@@ -1,6 +1,6 @@
 # Decision stability in spiking networks
 
-[![Verify study](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml) · [Release 1.0.0](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.0) · [Cite the software](CITATION.cff) · [Data guide](study/source_data/README.md)
+[![Verify study](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DrCanD/spiking-decision-stability/actions/workflows/verify.yml) · [Release 1.0.1](https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1) · [Cite the software](CITATION.cff) · [Data guide](study/source_data/README.md)
 
 **Can the same recording get two different labels from the same network?** A speech classifier heard the word *two* after two different sequences. It answered *two* after one sequence and *six* after the other. Only the state retained from the earlier words changed.
 
@@ -12,7 +12,7 @@ Research companion to *Decision stability in spiking networks depends on which n
 
 ## Try the decision test
 
-Clone this repository or [download the tagged source](https://github.com/DrCanD/spiking-decision-stability/archive/refs/tags/v1.0.0.zip) and open its root directory. The first example uses just the Python standard library.
+Clone this repository or [download the tagged source](https://github.com/DrCanD/spiking-decision-stability/archive/refs/tags/v1.0.1.zip) and open its root directory. The first example uses just the Python standard library.
 
 ```sh
 python -B examples/counter_stability.py

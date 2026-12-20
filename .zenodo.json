@@ -1,0 +1,24 @@
+{
+  "title": "Decision stability in spiking networks depends on which neurons retain state",
+  "description": "Research software and source data for testing whether retained neuronal state can change a spiking network's decision on the same input. This package contains an exact numerical example, analysis code and measured results for speech, image and motion tasks, Lean proof sources, MATLAB figure scripts and matched measurements of four reset policies on a Kria KV260. The 16 offline checks use the supplied results. The release excludes original recordings, trained weights and individual power readings. Original code is licensed under MIT and the author's result tables under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Dikmen, İsmail Can",
+      "affiliation": "İstinye University"
+    }
+  ],
+  "upload_type": "software",
+  "version": "1.0.1",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "spiking neural networks",
+    "decision stability",
+    "formal verification",
+    "neuromorphic computing",
+    "Lean 4",
+    "FPGA",
+    "reproducibility"
+  ]
+}

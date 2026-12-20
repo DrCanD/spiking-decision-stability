@@ -5,11 +5,12 @@ title: "Decision stability in spiking networks depends on which neurons retain s
 authors:
   - family-names: "Dikmen"
     given-names: "İsmail Can"
-version: "1.0.0"
+    affiliation: "İstinye University"
+version: "1.0.1"
 date-released: "2026-12-20"
 license: MIT
 repository-code: "https://github.com/DrCanD/spiking-decision-stability"
-url: "https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.0"
+url: "https://github.com/DrCanD/spiking-decision-stability/tree/v1.0.1"
 abstract: >-
   Software, formal proofs and numerical evidence for testing whether the state
   retained from an earlier input can change a spiking network's decision.

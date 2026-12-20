@@ -45,4 +45,4 @@ The data providers set access and reuse conditions. Original input data and thir
 
 ## Limits of this release
 
-The CPU checks recompute quantities from the supplied records. They do not retrain models or replace inference, Lean compilation or the board measurements. Some deeper analyses require the authors' model checkpoints, frozen intermediate arrays, or the corresponding hardware configuration. These inputs and individual power samples are outside this release. The [earlier software archive](https://doi.org/10.5281/zenodo.23239552) documents the CRISP and CLEAR framework. It predates the decision stability experiments.
+The CPU checks recompute quantities from the supplied records. They do not retrain models or replace inference, Lean compilation or the board measurements. Some deeper analyses require the authors' model checkpoints, frozen intermediate arrays, or the corresponding hardware configuration. These inputs and individual power samples are outside this release. The [earlier software archive](https://doi.org/10.5281/zenodo.24469694) documents the CRISP and CLEAR framework. It predates the decision stability experiments.
